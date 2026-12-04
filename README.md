@@ -77,3 +77,5 @@ El sistema modela una estructura de datos relacional para la gestión integral d
 
 4. **Usuario ↔ Préstamo (Relación 1:N):**
 * Un usuario registrado puede solicitar e inscribir múltiples préstamos a lo largo del tiempo.
+
+<img width="960" height="1280" alt="1" src="https://github.com/user-attachments/assets/5406d6ff-9026-4943-a433-fe34a56f5909" />
